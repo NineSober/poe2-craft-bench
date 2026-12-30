@@ -4,6 +4,8 @@ A single-file crafting bench for **Path of Exile 2**. Open `index.html` in a bro
 
 一个单文件《流放之路 2》做装台：浏览器打开 `index.html` 即可用，账本保存在本地 localStorage，不联网、不上传。
 
+**Live demo:** https://ninesober.github.io/poe2-craft-bench/ — the bench itself, running as a static page.
+
 ## What it does
 
 - **Crafting ledger** — track items in progress, materials consumed and their cost (priced in Exalted Orbs, converted at the exchange rate you enter), sale prices and unlinked trades.
